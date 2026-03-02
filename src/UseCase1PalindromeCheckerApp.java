@@ -1,23 +1,34 @@
 
 
-    public class UseCase1PalindromeCheckerApp {
+public class UseCase1PalindromeCheckerApp {
 
-        // Main Method - Entry point of the Java Application
-        public static void main(String[] args) {
+    // Main Method - Entry point of the Java Application
+    public static void main(String[] args) {
 
-            // Display Welcome Message
-            System.out.println("======================================");
-            System.out.println("      Welcome to PalindromeChecker    ");
-            System.out.println("======================================");
+        // Hardcoded String Literal
+        String word = "madam";
 
-            // Display Application Details
-            System.out.println("Application Name : PalindromeChecker App");
-            System.out.println("Application Version : 1.0");
+        System.out.println("======================================");
+        System.out.println("        PalindromeChecker App         ");
+        System.out.println("======================================");
+        System.out.println("Hardcoded Word : " + word);
 
-            System.out.println("--------------------------------------");
-            System.out.println("Application started successfully!");
-            System.out.println("Ready for palindrome processing...");
-            System.out.println("--------------------------------------");
+        // Reverse the string
+        String reversed = "";
+        for (int i = word.length() - 1; i >= 0; i--) {
+            reversed = reversed + word.charAt(i);
         }
+
+        // Check Palindrome using if-else
+        if (word.equals(reversed)) {
+            System.out.println("Result : \"" + word + "\" is a Palindrome.");
+        } else {
+            System.out.println("Result : \"" + word + "\" is NOT a Palindrome.");
+        }
+
+        System.out.println("======================================");
+        System.out.println("Program executed successfully.");
     }
+}
+
 
