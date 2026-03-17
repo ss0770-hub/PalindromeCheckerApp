@@ -1,6 +1,6 @@
-public class PalindromeCheckerApp import java.util.Scanner;
+import java.util.Scanner;
 
-public class UseCase3PalindromeCheckerApp {
+public class PalindromeCheckerApp {
 
     public static void main(String[] args) {
 
@@ -27,5 +27,4 @@ public class UseCase3PalindromeCheckerApp {
 
         scanner.close();
     }
-}{
 }
